@@ -9,7 +9,7 @@ To add this PPA to your system please type the following:-
 * sudo apt-get install software-properties-common
 * sudo add-apt-repository ppa:m-grant-prg/utils
 
-# To install these package
+# To install these packages
 * sudo apt-get update
 * For the Library:- sudo apt-get install libmgec2
 * For the development package:- sudo apt-get install libmgec-dev
