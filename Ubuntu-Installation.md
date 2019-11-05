@@ -11,7 +11,7 @@ To add this PPA to your system please type the following:-
 
 # To install these packages
 * sudo apt-get update
-* For the Library:- sudo apt-get install libmgec2
+* For the Library:- sudo apt-get install libmgec
 * For the development package:- sudo apt-get install libmgec-dev
 * For the document package:- sudo apt-get install libmgec-doc
 
