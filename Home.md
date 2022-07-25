@@ -15,6 +15,8 @@ Notable function subjects include:-
 * A realloc wrapper with error handling
 * Buffers and Messages
 
+Online Doxygen documentation can be found at https://m-grant-prg.github.io/libmgec/
+
 If you are going to build, or build against, this libmgec MGE General C Library
 then you must install the development files.
 
